@@ -1,0 +1,10 @@
+# 仪表数字识别配置
+model:
+  type: yolov8n
+  epochs: 50
+  imgsz: 640
+  batch: 16
+  conf: 0.5
+
+data:
+  yaml: data/digits.yaml
